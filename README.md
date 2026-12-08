@@ -71,7 +71,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
         ctx.lineWidth = 8;
         ctx.strokeStyle = "brown";
         ctx.lineCap = "round";
-        ctx.stroke();cd
+        ctx.stroke();
 
         ctx.beginPath();
         ctx.arc(225, 335, 25, 0, Math.PI);
@@ -87,7 +87,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 
 ## OUTPUT
-![alt text](image.png)
+![alt text](image-1.png)
 
 
 ## RESULT
